@@ -368,6 +368,8 @@ PAGES2 = [
 <p>Take a resort bus to <a href="/ski/niseko/">Niseko</a>. Ski or snowboard for three days, or try snowshoeing and onsen if you don't ski. Stay in Grand Hirafu for restaurants on foot: <a href="/where-to-stay/niseko/">where to stay in Niseko</a>.</p>
 <h2 id="end">Days 6 and 7: Noboribetsu or Asahikawa</h2>
 <p>For relaxation, go to <a href="/destinations/noboribetsu/">Noboribetsu</a> for Hell Valley and a ryokan night. For wildlife and scenery, go to <a href="/destinations/asahikawa/">Asahikawa</a> for the penguin walk and the snowy fields of Biei. Return to New Chitose for your flight.</p>
+<h2 id="okinawa">Add some sun: Okinawa</h2>
+<p>Japan's other end makes a good contrast after a week of snow. Okinawa's winters are mild, with whale watching and early cherry blossoms, and Peach flies direct from New Chitose to Naha in about three and a half to four hours. See our sister site's guide to <a href="https://okinawaislandguide.com/plan/okinawa-in-winter/" rel="noopener" target="_blank">Okinawa in winter</a>.</p>
 <h2 id="transport">Getting around</h2>
 <p>Trains cover Sapporo, Otaru, Noboribetsu and Asahikawa; see <a href="/plan/getting-around/">the Hokkaido Rail Pass</a>. Niseko is easiest by resort bus.</p>
 <p class="book">""" + RAILPASS + " &middot; " + KLOOK_SAPPORO + """</p>
@@ -375,7 +377,7 @@ PAGES2 = [
 "faq": [
     ("Is a week enough for Hokkaido in winter?", "A week covers Sapporo, Otaru, a ski resort and one more area comfortably."),
 ],
-"sources": [SRC_EVENTS, ("JR Hokkaido: Hokkaido Rail Pass", "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/")],
+"sources": [("FlightConnections: Sapporo to Okinawa flights", "https://www.flightconnections.com/flights-from-cts-to-oka"), SRC_EVENTS, ("JR Hokkaido: Hokkaido Rail Pass", "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/")],
 "related": ["/destinations/sapporo/", "/ski/niseko/", "/destinations/noboribetsu/", "/plan/hokkaido-summer-itinerary/"],
 },
 {

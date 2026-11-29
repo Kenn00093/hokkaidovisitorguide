@@ -72,6 +72,7 @@ PAGES = [
 <p>Hokkaido stays cooler than the rest of Japan in summer, which is why domestic visitors flock here. Furano's lavender peaks from mid July into early August; see <a href="/things-to-do/furano-lavender/">the lavender guide</a>. Book cars and rooms early for July and August.</p>
 <h2 id="autumn">Autumn (September to November)</h2>
 <p>Autumn colour starts in the Daisetsuzan mountains in mid September and works down to Sapporo by late October. November is the quietest month: the colour is over and the ski season has not started.</p>
+<p>Looking for beach weather instead? Okinawa, at the far south of Japan, is warm when Hokkaido is snowy: see <a href="https://okinawaislandguide.com/plan/best-time-to-visit/" rel="noopener" target="_blank">the best time to visit Okinawa</a>.</p>
 <p>For temperatures and snowfall, see <a href="/plan/weather/">Hokkaido weather by month</a>; for a first winter trip, try <a href="/plan/hokkaido-winter-itinerary/">our 7-day itinerary</a>.</p>
 """,
 "faq": [
@@ -102,6 +103,8 @@ PAGES = [
 <p class="book"><!-- TP hvg-getting-there-aviasales --><a href="https://aviasales.tpx.lu/vPBiwPBH" {AFF}>Search flights to Sapporo (New Chitose) on Aviasales</a></p>
 <h2 id="train">By train from Tokyo</h2>
 <p>The Hokkaido Shinkansen runs from Tokyo through the undersea Seikan Tunnel to Shin-Hakodate-Hokuto, outside Hakodate. The extension to Sapporo has been delayed well beyond its original 2030 target, so for now you change to a limited express for the last stretch. It is a scenic trip but a long one: about 7 hours 45 minutes to Sapporo. The Japan Rail Pass covers it; the <a href="/plan/getting-around/">Hokkaido Rail Pass</a> does not cover the Shinkansen.</p>
+<h2 id="okinawa">Combining Hokkaido and Okinawa</h2>
+<p>Peach runs a direct flight between New Chitose and Naha, about three and a half to four hours, so you can pair snow or summer flowers in Hokkaido with beaches in Okinawa without going back through Tokyo. See <a href="https://okinawaislandguide.com/plan/getting-there/" rel="noopener" target="_blank">getting to Okinawa</a> on our sister site, Okinawa Island Guide.</p>
 <h2 id="airport">From New Chitose to Sapporo and the ski resorts</h2>
 <p>JR's Rapid Airport trains run to Sapporo several times an hour, the fastest taking 33 minutes, and some continue to Otaru. For Niseko and the other resorts, see <a href="/ski/new-chitose-to-niseko/">New Chitose to Niseko</a>.</p>
 """,
@@ -109,7 +112,7 @@ PAGES = [
     ("Which airport is closest to Niseko?", "New Chitose (CTS). The resort buses take about 3 hours to 3 hours 30 minutes to Hirafu."),
     ("Does the Shinkansen go to Sapporo?", "Not yet. It ends at Shin-Hakodate-Hokuto; the Sapporo extension has been delayed."),
 ],
-"sources": [SRC_JRH_AIRPORT, ("New Chitose Airport", "https://www.new-chitose-airport.jp/en/")],
+"sources": [("FlightConnections: Sapporo to Okinawa flights", "https://www.flightconnections.com/flights-from-cts-to-oka"), SRC_JRH_AIRPORT, ("New Chitose Airport", "https://www.new-chitose-airport.jp/en/")],
 "related": ["/plan/getting-around/", "/ski/new-chitose-to-niseko/", "/destinations/sapporo/", "/plan/tokyo-to-sapporo/", "/plan/new-chitose-airport/"],
 },
 {
