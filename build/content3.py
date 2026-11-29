@@ -11,6 +11,10 @@ KIWITAXI = f'<!-- TP hvg-niseko-transfer-kiwitaxi --><a href="https://kiwitaxi.t
 KLOOK_NISEKO = f'<!-- TP hvg-niseko-klook --><a href="https://klook.tpx.lu/8Bpt3Y9j" {AFF}>Niseko buses and lift deals on Klook</a>'
 
 
+def tp(sub, url, label):
+    return f'<!-- TP {sub} --><a href="{url}" {AFF}>{label}</a>'
+
+
 def book(*links):
     return '<p class="book">' + " &middot; ".join(links) + "</p>"
 
@@ -79,7 +83,7 @@ PAGES3 = [
 <p>A late Special Rapid leaves the airport at 23:21 for late arrivals, and it leaves on time whether or not flights are delayed.</p>
 <h2 id="bus">Airport buses</h2>
 <p>Hokkaido Chuo Bus and Hokuto Kotsu run buses to central Sapporo hotels. From 1 April 2026 the adult fare to central Sapporo rose from &yen;1,300 to &yen;1,500, so the train is now cheaper as well as faster. Buses make sense if your hotel is near a bus stop and far from a station, or if you have a lot of luggage. Ski resort buses to Niseko, Rusutsu and Furano also leave from the airport in winter: see <a href="/ski/new-chitose-to-niseko/">New Chitose to Niseko</a>.</p>
-""" + book(KIWITAXI, ESIM) + """
+""" + book(tp("hvg-airport-kiwitaxi","https://kiwitaxi.tpx.lu/ObCkPlRN","Book a private airport transfer on Kiwitaxi"), tp("hvg-airport-airalo","https://airalo.tpx.lu/1eA3sfAM","Japan eSIMs on Airalo")) + """
 <h2 id="terminals">Domestic and international terminals</h2>
 <p>The two terminals are joined by a connecting building. Its third floor holds the family attractions, and the domestic terminal has food courts and the main souvenir shops on its second and third floors.</p>
 <ul>
@@ -121,7 +125,7 @@ PAGES3 = [
 "body": """
 <h2 id="trains">Trains and subway</h2>
 <p>JR trains run from here to the airport, Otaru, Asahikawa, Hakodate and the rest of Hokkaido. The city subway's Namboku and Toho lines stop at Sapporo Station; the Tozai line crosses them one stop south at Odori. For long-distance trains, book seats in advance in busy periods. If you plan several long trips, compare the cost with a <a href="/plan/getting-around/">Hokkaido Rail Pass</a>.</p>
-""" + book(RAILPASS) + """
+""" + book(tp("hvg-station-klook-railpass","https://klook.tpx.lu/sOXobyTB","Hokkaido Rail Pass on Klook")) + """
 <h2 id="t38">JR Tower Observatory T38</h2>
 <p>The observation deck is 160 metres up, on the 38th floor of JR Tower, with 360-degree views over the city to the mountains. It is open 10:00 to 22:00 (last entry 21:30), and the ticket desk is on the sixth floor of Stellar Place East. Adult admission was &yen;740 at our last check. The view is best after dark.</p>
 <h2 id="shopping">Shopping and food in the station</h2>
@@ -133,7 +137,7 @@ PAGES3 = [
 <p>More: <a href="/things-to-do/shopping-in-sapporo/">shopping in Sapporo</a> and <a href="/things-to-do/sushi-in-sapporo/">sushi in Sapporo</a>.</p>
 <h2 id="getting-around">Walking to Odori and Susukino</h2>
 <p>The underground walkway from the station runs to Odori in about ten minutes and continues to Susukino. In winter it is the easiest way to cross the centre, and it connects to the subway, department stores and many hotels.</p>
-""" + tours("Sapporo city tour", "Sapporo city tours") + book(KLOOK_SAPPORO),
+""" + tours("Sapporo city tour", "Sapporo city tours") + book(tp("hvg-station-klook","https://klook.tpx.lu/X0vI5NMe","JR Tower T38 and Sapporo tickets on Klook")),
 "faq": [
     ("How much is the JR Tower T38 observation deck?", "Adult admission was &yen;740 at our last check. It is open 10:00 to 22:00, with last entry at 21:30."),
     ("Where is the Pok&eacute;mon Center in Sapporo?", "On the eighth floor of Daimaru Sapporo, which is connected to Sapporo Station."),
@@ -200,7 +204,7 @@ PAGES3 = [
 <p>During the <strong>Sapporo Summer Festival</strong> the park turns into one of Japan's largest open-air beer gardens. In 2026 it ran from 23 July to 18 August, with each block run by a different brewer. Entry is free; you pay for food and drink. The corn wagons selling grilled Hokkaido corn are a summer tradition.</p>
 <h2 id="autumn">Autumn: Autumn Fest</h2>
 <p>In September the <strong>Sapporo Autumn Fest</strong> brings food stalls from across Hokkaido to the park: seafood, ramen, dairy and local wine. Go at lunchtime on a weekday for shorter queues.</p>
-""" + tours("Sapporo", "Sapporo tours and experiences") + book(KLOOK_SAPPORO),
+""" + tours("Sapporo", "Sapporo tours and experiences") + book(tp("hvg-odori-klook","https://klook.tpx.lu/rUGkYJ7b","Sapporo tours and tickets on Klook")),
 "faq": [
     ("When is the Odori Park beer garden?", "During the Sapporo Summer Festival, from late July to mid August. In 2026 it ran from 23 July to 18 August."),
     ("Are Odori Park events free?", "Most are free to enter, including the Snow Festival, White Illumination and the beer garden; you pay for food and drink."),
@@ -254,7 +258,7 @@ PAGES3 = [
 <li><strong>November</strong>: cold and grey, with the first snow usually settling late in the month.</li>
 </ul>
 <p>The ski resorts in the mountains are colder and far snowier than the city: see <a href="/plan/weather/">Hokkaido weather</a> and <a href="/ski/niseko-snow/">Niseko snow</a>.</p>
-""" + book(ESIM),
+""" + book(tp("hvg-weather-airalo","https://airalo.tpx.lu/gjlSoLzA","Japan eSIMs on Airalo")),
 "faq": [
     ("How cold is Sapporo in winter?", "January averages &minus;3.2&deg;C, with average highs just below freezing and lows around &minus;6&deg;C."),
     ("How much snow does Sapporo get?", "About 479 cm in a typical winter, using the Japan Meteorological Agency's 1991&ndash;2020 averages."),
@@ -380,7 +384,7 @@ PAGES3 = [
 <p>Many shops offer tax-free shopping for visitors on a temporary stay; bring your passport.</p>
 <h2 id="outlet">Mitsui Outlet Park Sapporo Kitahiroshima</h2>
 <p>One of Hokkaido's largest outlet malls, indoors, with about 180 stores. A direct Chuo Bus from the Sapporo Station area takes about 50 minutes (&yen;500 adult at last check, hourly departures in the morning and early afternoon), and buses from New Chitose Airport take about 30 minutes, so it works on the way to or from a flight.</p>
-""" + tours("Sapporo", "Sapporo tours and experiences") + book(KLOOK_SAPPORO),
+""" + tours("Sapporo", "Sapporo tours and experiences") + book(tp("hvg-shopping-klook","https://klook.tpx.lu/bPEsm3NS","Sapporo tours and tickets on Klook")),
 "faq": [
     ("Where is the Pok&eacute;mon Center in Sapporo?", "On the eighth floor of Daimaru Sapporo, connected to Sapporo Station."),
     ("How do I get to Mitsui Outlet Park from Sapporo?", "Take the direct Chuo Bus from the Sapporo Station area, about 50 minutes; buses from New Chitose Airport take about 30 minutes."),
@@ -417,7 +421,7 @@ PAGES3 = [
 <p>Hokkaido Jingu is the island's main Shinto shrine, set in the woods of Maruyama Park next to Maruyama Zoo. It is free to visit, and busy with cherry blossom in early May and at New Year. The shrine's festival is held in mid June.</p>
 <h2 id="moerenuma">Moerenuma Park</h2>
 <p>The sculptor Isamu Noguchi designed the whole park as one sculpture on a former landfill site: a glass pyramid, an artificial mountain, fountains and playground equipment he designed. Entry and parking are free; it opens 7:00 to 22:00. Take a Chuo Bus from Kanjo-dori-Higashi subway station (about 25 minutes). In winter you can sledge and cross-country ski there.</p>
-""" + tours("Sapporo city tour", "Sapporo city tours") + book(KLOOK_SAPPORO),
+""" + tours("Sapporo city tour", "Sapporo city tours") + book(tp("hvg-landmarks-klook","https://klook.tpx.lu/NC7cxE4v","Mt Moiwa Ropeway and Sapporo tickets on Klook")),
 "faq": [
     ("How much is the Sapporo Clock Tower?", "Adult admission is &yen;350; children below university age go free."),
     ("Which is better, the TV Tower or JR Tower T38?", "The TV Tower looks straight down Odori Park, best for the Snow Festival; T38 is higher, with the wider night view."),
@@ -454,7 +458,7 @@ PAGES3 = [
 <p>Most of the large hotels sell day-use bathing, usually in the middle of the day; some add lunch. Rules and hours change by hotel and season, and some don't take day visitors at weekends, so check before you go. Read our <a href="/things-to-do/onsen-etiquette/">onsen etiquette</a> guide first. The free <strong>Futami footbath</strong> overlooks the Toyohira River and is open all year.</p>
 <h2 id="walk">The Futami walk</h2>
 <p>From Futami Park, an easy trail crosses the red <strong>Futami Suspension Bridge</strong> over the gorge to the Kappabuchi pool, named after the kappa water spirit you'll see statues of all over town. In early to mid October this is one of the best autumn-leaf walks near Sapporo, and very busy.</p>
-""" + tours("Jozankei", "Jozankei day trips"),
+""" + book(tp("hvg-jozankei-klook","https://klook.tpx.lu/D52INobd","Jozankei day trips on Klook")) + tours("Jozankei", "Jozankei day trips"),
 "faq": [
     ("How long is the bus from Sapporo to Jozankei?", "About 60 minutes on the reserved Kappa Liner, or 70 to 80 minutes on the regular route buses."),
     ("Can you visit Jozankei Onsen as a day trip?", "Yes. Many hotels sell day-use baths and there are free footbaths, though staying overnight is more relaxing."),
@@ -506,7 +510,7 @@ PAGES3 = [
 <li><a href="/destinations/otaru/">Otaru</a>: canal, glassworks and sushi, 40 minutes by train.</li>
 <li><a href="/ski/sapporo-ski-resorts/">Sapporo Teine and Kokusai</a> for a day of skiing from the city.</li>
 </ol>
-""" + tours("Sapporo", "Sapporo tours and day trips") + book(KLOOK_SAPPORO) + """
+""" + tours("Sapporo", "Sapporo tours and day trips") + book(tp("hvg-sapporo-hub-klook","https://klook.tpx.lu/ngzCf1CW","Sapporo tours and tickets on Klook")) + """
 <p>Planning where to base yourself? See <a href="/where-to-stay/sapporo/">where to stay in Sapporo</a> and <a href="/plan/sapporo-weather/">Sapporo weather by month</a>.</p>
 """,
 "faq": [
@@ -544,7 +548,7 @@ PAGES3 = [
 </ul>
 <h2 id="getting-there">Getting there and around</h2>
 <p>The Ozora limited express runs Sapporo to Kushiro in about four hours (&yen;9,990, covered by the Hokkaido Rail Pass; seat reservations required). Flights from Tokyo land at Kushiro airport. The viewing sites are spread out, so rent a car or join a tour; see <a href="/plan/renting-a-car/">renting a car</a> and <a href="/plan/driving-in-hokkaido/">driving in Hokkaido</a>, as roads are icy in winter.</p>
-""" + book(RAILPASS, CARS) + tours("Kushiro crane", "Kushiro crane-watching tours") + """
+""" + book(tp("hvg-kushiro-klook-railpass","https://klook.tpx.lu/bdcFrBpv","Hokkaido Rail Pass on Klook"), CARS) + tours("Kushiro crane", "Kushiro crane-watching tours") + """
 <p>Combine with <a href="/things-to-do/drift-ice/">drift ice</a> on the Okhotsk coast in February.</p>
 """,
 "faq": [
@@ -668,7 +672,7 @@ PAGES3 = [
 </ul>
 <h2 id="report">Checking the snow report</h2>
 <p>Niseko United publishes daily lift status, weather and snow information on its website and app, and the Niseko Avalanche Information is updated each morning for anyone heading through the backcountry gates. See <a href="/ski/niseko-backcountry-gates/">Niseko backcountry gates</a>. Wind is the big variable: upper lifts and the gondolas close in strong wind, sometimes for days.</p>
-""" + book(KLOOK_NISEKO, KIWITAXI) + tours("Niseko", "Niseko lessons and tours") + """
+""" + book(tp("hvg-niseko-snow-klook","https://klook.tpx.lu/cs1rDpNf","Niseko buses and lift deals on Klook"), tp("hvg-niseko-snow-kiwitaxi","https://kiwitaxi.tpx.lu/OiWUTyfa","Book a private airport transfer on Kiwitaxi")) + tours("Niseko", "Niseko lessons and tours") + """
 <p>Plan your trip: <a href="/ski/niseko/">skiing in Niseko</a>, <a href="/ski/ski-season-dates/">ski season dates</a> and <a href="/ski/niseko-vs-rusutsu/">Niseko vs Rusutsu</a>.</p>
 """,
 "faq": [
@@ -697,7 +701,7 @@ PAGES3 = [
 "body": """
 <h2 id="fly">Flying</h2>
 <p>JAL, ANA, Air Do, Skymark, Peach, Jetstar Japan and Spring Japan all fly Tokyo to Sapporo. Most flights use Haneda; the low-cost carriers fly mostly from Narita and can be very cheap if you book early and travel light. The flight takes about 90 minutes, and from New Chitose the train reaches Sapporo in as little as 33 minutes. See <a href="/plan/new-chitose-airport/">New Chitose Airport</a>.</p>
-""" + book(AVIASALES) + """
+""" + book(tp("hvg-tokyo-sapporo-aviasales","https://aviasales.tpx.lu/ZW9TeEjj","Search flights from Tokyo to Sapporo on Aviasales")) + """
 <h2 id="train">Train</h2>
 <p>The Hokkaido Shinkansen runs from Tokyo through the Seikan undersea tunnel to Shin-Hakodate-Hokuto, about 4 hours at fastest. There you change to the Hokuto limited express for about 3.5 hours more to Sapporo, so the whole trip takes about 7.5 to 8 hours. A one-way ticket costs about &yen;27,000 to &yen;28,000. Reserve seats on both trains in busy periods.</p>
 <p>The extension of the Shinkansen to Sapporo has been delayed by tunnelling problems; it was due around 2030 and is now expected in the late 2030s.</p>
@@ -707,7 +711,7 @@ PAGES3 = [
 <li><strong>Take the train</strong> if you have a Japan Rail Pass or JR East pass, want to see the countryside, or want to stop in <a href="/destinations/hakodate/">Hakodate</a> on the way.</li>
 <li>In winter, flights are occasionally cancelled in heavy snow; trains can be delayed too. Avoid tight connections to international flights.</li>
 </ul>
-""" + book(RAILPASS),
+""" + book(tp("hvg-tokyo-sapporo-klook-railpass","https://klook.tpx.lu/VDX5WBR0","Hokkaido Rail Pass on Klook")),
 "faq": [
     ("How long is the flight from Tokyo to Sapporo?", "About 90 minutes from Haneda or Narita to New Chitose."),
     ("Can you take the bullet train from Tokyo to Sapporo?", "Not all the way yet. The Shinkansen ends at Shin-Hakodate-Hokuto; change to the Hokuto limited express for Sapporo, about 7.5 to 8 hours in total."),
@@ -798,7 +802,7 @@ PAGES3 = [
 <p>Read <a href="/ski/rusutsu/">skiing in Rusutsu</a>.</p>
 <h2 id="both">Doing both</h2>
 <p>Rusutsu is close enough to Niseko for a day trip by car or shuttle. A common plan is a week based in Niseko with one or two days at Rusutsu when the wind closes Niseko's upper lifts.</p>
-""" + book(KIWITAXI, KLOOK_NISEKO) + tours("Niseko Rusutsu", "Niseko and Rusutsu lessons and tours"),
+""" + book(tp("hvg-niseko-rusutsu-kiwitaxi","https://kiwitaxi.tpx.lu/TGFcI1mF","Book a private airport transfer on Kiwitaxi"), tp("hvg-niseko-rusutsu-klook","https://klook.tpx.lu/dJBVY364","Niseko and Rusutsu deals on Klook")) + tours("Niseko Rusutsu", "Niseko and Rusutsu lessons and tours"),
 "faq": [
     ("Is Niseko or Rusutsu better?", "Niseko for variety, backcountry and nightlife; Rusutsu for tree skiing, shorter lines and a quieter, family-friendly resort."),
     ("Is Rusutsu on the Epic Pass?", "Yes. Niseko United accepts the Ikon and Mountain Collective passes instead."),
@@ -833,7 +837,7 @@ PAGES3 = [
 <li><strong>Day 6: Shiretoko.</strong> The Five Lakes boardwalk (free) or a guided walk on the ground trail, and a boat cruise along the cliffs. See <a href="/destinations/shiretoko/">Shiretoko</a>.</li>
 <li><strong>Day 7: Kushiro.</strong> Drive south via Lake Mashu and Lake Akan to the Kushiro Wetlands, then fly home from Kushiro or Memanbetsu, or take the train back to Sapporo.</li>
 </ol>
-""" + book(CARS, KLOOK_FURANO) + tours("Furano Biei", "Furano and Biei tours") + """
+""" + book(CARS, tp("hvg-summer-klook","https://klook.tpx.lu/AxWLjWrV","Furano and Biei tours on Klook")) + tours("Furano Biei", "Furano and Biei tours") + """
 <h2 id="tips">Tips</h2>
 <ul>
 <li>Book cars and hotels early for July and August, especially in Furano during lavender season.</li>
@@ -887,7 +891,7 @@ PAGES3 = [
 <li>Book a private transfer from the airport to avoid the long bus with tired children.</li>
 <li>Build in a non-ski day: snow tubing, a dog-sled ride or an onsen.</li>
 </ul>
-""" + book(KIWITAXI, KLOOK_NISEKO),
+""" + book(tp("hvg-kids-kiwitaxi","https://kiwitaxi.tpx.lu/rGwzacc0","Book a private airport transfer on Kiwitaxi"), tp("hvg-kids-klook","https://klook.tpx.lu/CTixG2WP","Ski lessons and passes for kids on Klook")),
 "faq": [
     ("What is the best ski resort in Hokkaido for families?", "Rusutsu and Niseko are the most popular; Tomamu, Kiroro and Furano are quieter alternatives with family facilities."),
     ("What age is a child lift ticket in Hokkaido?", "Usually ages 4 to 12; children under 4 or not yet at school often ski free."),
