@@ -72,6 +72,7 @@ PAGES = [
 <p>Hokkaido stays cooler than the rest of Japan in summer, which is why domestic visitors flock here. Furano's lavender peaks from mid July into early August; see <a href="/things-to-do/furano-lavender/">the lavender guide</a>. Book cars and rooms early for July and August.</p>
 <h2 id="autumn">Autumn (September to November)</h2>
 <p>Autumn colour starts in the Daisetsuzan mountains in mid September and works down to Sapporo by late October. November is the quietest month: the colour is over and the ski season has not started.</p>
+<p>For temperatures and snowfall, see <a href="/plan/weather/">Hokkaido weather by month</a>; for a first winter trip, try <a href="/plan/hokkaido-winter-itinerary/">our 7-day itinerary</a>.</p>
 """,
 "faq": [
     ("What is the best month to ski in Hokkaido?", "January and February have the most reliable powder. Late December is good too, but the New Year week is the most expensive."),
@@ -137,7 +138,7 @@ PAGES = [
 <h2 id="airport">The airport train</h2>
 <p>From New Chitose Airport, JR Rapid Airport trains run to Sapporo several times an hour. The fastest Special Rapid takes 33 minutes and the regular Rapid about 37 minutes; some trains continue to Otaru.</p>
 <h2 id="driving">Driving</h2>
-<p>Outside the cities, Hokkaido is built for driving: long, quiet roads and towns far apart. You need an International Driving Permit (or a translation for some licences) to rent a car in Japan. In winter, rental cars come with winter tyres, but roads can be icy and mountain passes close in storms. If you have not driven on snow before, take the bus to the ski resorts.</p>
+<p>Outside the cities, Hokkaido is built for driving: long, quiet roads and towns far apart. You need an International Driving Permit (or a translation for some licences) to rent a car in Japan. In winter, rental cars come with winter tyres, but roads can be icy and mountain passes close in storms. If you have not driven on snow before, take the bus to the ski resorts. More in <a href="/plan/driving-in-hokkaido/">driving in Hokkaido</a>.</p>
 <p class="book"><a href="https://www.discovercars.com/japan?a_aid=panamaexpatlife&amp;data1=hokkaidovisitorguide" {AFF}>Compare car rental in Hokkaido on Discover Cars</a></p>
 <h2 id="data">Mobile data</h2>
 <p>A Japan eSIM is the easiest way to stay online for maps and bus times; set it up before you fly.</p>
@@ -177,7 +178,7 @@ PAGES = [
 <tr><td><a href="/ski/sapporo-ski-resorts/">Teine and Kokusai</a></td><td>Day trips from Sapporo</td><td>Under 2 h</td></tr></tbody></table>
 <p>Travel times are approximate and longer in heavy snow.</p>
 <h2 id="choose">How to choose</h2>
-<p>First trip, mixed group, or want bars and restaurants on foot: Niseko. Skiing every day and want less of a scene: Rusutsu or Kiroro. Want colder snow and a Japanese town: Furano. Want everything in one resort with no driving: Tomamu or Rusutsu. Many skiers combine two, such as Niseko and Rusutsu, which are close together.</p>
+<p>First trip, mixed group, or want bars and restaurants on foot: Niseko. Skiing every day and want less of a scene: Rusutsu or Kiroro. Want colder snow and a Japanese town: Furano. Want everything in one resort with no driving: Tomamu or Rusutsu. Many skiers combine two, such as Niseko and Rusutsu, which are close together. Step-by-step planning: <a href="/ski/planning-a-ski-trip/">how to plan a Hokkaido ski trip</a>.</p>
 <h2 id="passes">Ikon and Mountain Collective</h2>
 <p>Niseko United is on both the Ikon Pass and the Mountain Collective. Ikon holders can use their pass as the All Mountain pass for the days their tier allows, with no reservation needed.</p>
 """,
@@ -239,7 +240,7 @@ PAGES = [
 ],
 "body": """
 <h2 id="areas">The four areas</h2>
-<p><strong>Grand Hirafu</strong> is the largest, with the village of bars, restaurants and most of the accommodation at its base. <strong>Hanazono</strong> is next door, with a newer base area and family facilities. <strong>Niseko Village</strong> has the Hilton and Green Leaf hotels. <strong>Annupuri</strong>, on the far side, is quieter with gentler runs. You can ski between them over the top when the upper lifts are running.</p>
+<p><strong>Grand Hirafu</strong> is the largest, with the village of bars, restaurants and most of the accommodation at its base. <strong>Hanazono</strong> is next door, with a newer base area and family facilities. <strong>Niseko Village</strong> has the Hilton and Green Leaf hotels. <strong>Annupuri</strong>, on the far side, is quieter with gentler runs. You can ski between them over the top when the upper lifts are running. Off-piste access is through the official gates: see <a href="/ski/niseko-backcountry-gates/">the Niseko Rules</a>.</p>
 <h2 id="passes">Lift passes</h2>
 <p>The All Mountain pass covers all four areas and the Niseko United shuttle. There is also a cheaper pass for Hirafu and Hanazono only. The adult All Mountain season pass for 2026-27 is &yen;184,400. Niseko United had not published 2026-27 day pass prices on its pass page when we checked, so check the official site before you buy. Ikon Pass holders can use their pass as the All Mountain pass for their tier's days; Mountain Collective holders get two days.</p>
 <h2 id="lessons">Ski school and rentals</h2>
@@ -453,7 +454,7 @@ PAGES = [
 <h2 id="see">What to see</h2>
 <p><strong>Odori Park</strong> runs through the centre and is the main site of the Snow Festival. <strong>Susukino</strong>, just south, is the food and nightlife district. The <strong>Sapporo TV Tower</strong> gives a view down the park, and the <strong>Sapporo Beer Museum</strong> covers the city's brewing history. Mount Moiwa's ropeway is the classic night view.</p>
 <h2 id="eat">What to eat</h2>
-<p>Miso ramen, soup curry, Genghis Khan (grilled lamb), and seafood from the morning markets at Nijo and the Central Wholesale Market.</p>
+<p>Miso ramen, soup curry, Genghis Khan (grilled lamb), and seafood from the morning markets at Nijo and the Central Wholesale Market. More in <a href="/things-to-do/hokkaido-food/">what to eat in Hokkaido</a>.</p>
 """ + tours("Sapporo food tour", "Sapporo food tours") + """
 <h2 id="day-trips">Day trips</h2>
 <p><a href="/destinations/otaru/">Otaru</a> is about 30 to 45 minutes by train. Jozankei hot springs are an hour by bus. In winter, <a href="/ski/sapporo-ski-resorts/">Teine and Kokusai</a> are day-trip ski hills.</p>
@@ -540,7 +541,7 @@ PAGES = [
 <p>Biei's rolling fields, the Patchwork Road and Panorama Road, and the Blue Pond (Shirogane) are best seen by car or on a tour. The fields are working farms, so stay on the roads.</p>
 """ + tours("Furano Biei", "Furano and Biei tours") + """
 <h2 id="winter">Winter</h2>
-<p>From December, Furano becomes a ski town; see <a href="/ski/furano/">skiing in Furano</a>. Outside summer, public transport to the farms is very limited.</p>
+<p>From December, Furano becomes a ski town; see <a href="/ski/furano/">skiing in Furano</a>. Outside summer, public transport to the farms is very limited. Nearby <a href="/destinations/asahikawa/">Asahikawa</a> is a good winter base.</p>
 """,
 "faq": [
     ("Can you visit Furano without a car?", "In summer, yes, with sightseeing buses and the Norokko train. Outside summer it is much harder."),
@@ -567,7 +568,7 @@ PAGES = [
 <h2 id="sites">The three sites</h2>
 <p><strong>Odori Park</strong> is the main site, with the large snow sculptures, some over 25 metres wide, plus smaller sculptures and evening light shows. <strong>Susukino</strong>, on the main street from Minami 4-jo to Minami 7-jo, has ice sculptures. <strong>Tsudome</strong>, in Higashi-ku, is the snow-play site with slides and activities, aimed at families.</p>
 <h2 id="tips">Planning tips</h2>
-<p>Go to Odori after dark for the lighting and again in daylight for the detail. Wear boots with grip: the pavements are icy. Combine with the <a href="/destinations/otaru/">Otaru Snow Light Path</a>, 6 to 13 February 2027, and with a ski day at <a href="/ski/sapporo-ski-resorts/">Teine or Kokusai</a>.</p>
+<p>Go to Odori after dark for the lighting and again in daylight for the detail. Wear boots with grip: the pavements are icy. Combine with the <a href="/destinations/otaru/">Otaru Snow Light Path</a>, 6 to 13 February 2027, and with a ski day at <a href="/ski/sapporo-ski-resorts/">Teine or Kokusai</a>. See all <a href="/things-to-do/winter-festivals/">Hokkaido winter festivals</a>.</p>
 """ + tours("Sapporo Snow Festival", "Snow Festival tours") + """
 <h2 id="history">A little history</h2>
 <p>The festival started in 1950, when local high school students built a few snow statues in Odori Park.</p>
@@ -595,7 +596,7 @@ PAGES = [
 ],
 "body": """
 <h2 id="when">When to go</h2>
-<p>The ice usually arrives off Abashiri in late January and is most reliable from February to early March. It is a natural event, so there is no guarantee on any given day: wind can push the ice offshore overnight. Allow two days in the area if you can. The 2027 sailing schedule had not been published when we checked.</p>
+<p>The ice usually arrives off Abashiri in late January and is most reliable from February to early March. It is a natural event, so there is no guarantee on any given day: wind can push the ice offshore overnight. Allow two days in the area if you can; in summer the same area is the gateway to <a href="/destinations/shiretoko/">Shiretoko</a>. The 2027 sailing schedule had not been published when we checked.</p>
 <h2 id="aurora">The icebreaker Aurora</h2>
 <p>The Aurora pushes through the ice with its weight, and you watch from heated cabins or the open deck. It boards at the Ryuhyo-Kaido Abashiri roadside station, a five-minute drive from JR Abashiri station. When there is no ice, the ship still sails a sea course.</p>
 """ + tours("Abashiri drift ice", "Drift ice tours") + """
