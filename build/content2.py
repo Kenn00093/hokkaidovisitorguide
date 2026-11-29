@@ -279,7 +279,7 @@ PAGES2 = [
     ("Does Hokkaido have a rainy season?", "Not the June rainy season that most of Japan has."),
 ],
 "sources": [SRC_JMA, SRC_SAPPORO_WINTER],
-"related": ["/plan/best-time-to-visit/", "/plan/what-to-pack-for-winter/", "/ski/ski-season-dates/"],
+"related": ["/plan/best-time-to-visit/", "/plan/what-to-pack-for-winter/", "/ski/ski-season-dates/", "/plan/sapporo-weather/"],
 },
 {
 "path": "/plan/driving-in-hokkaido/",
@@ -309,7 +309,7 @@ PAGES2 = [
     ("Do rental cars in Hokkaido have winter tyres?", "Yes, in winter rental cars normally come with snow tyres."),
 ],
 "sources": [SRC_MPD_IDP, SRC_JNTO_CAR],
-"related": ["/plan/getting-around/", "/destinations/shiretoko/", "/plan/weather/"],
+"related": ["/plan/getting-around/", "/destinations/shiretoko/", "/plan/weather/", "/plan/renting-a-car/"],
 },
 {
 "path": "/plan/what-to-pack-for-winter/",
@@ -376,7 +376,7 @@ PAGES2 = [
     ("Is a week enough for Hokkaido in winter?", "A week covers Sapporo, Otaru, a ski resort and one more area comfortably."),
 ],
 "sources": [SRC_EVENTS, ("JR Hokkaido: Hokkaido Rail Pass", "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/")],
-"related": ["/destinations/sapporo/", "/ski/niseko/", "/destinations/noboribetsu/"],
+"related": ["/destinations/sapporo/", "/ski/niseko/", "/destinations/noboribetsu/", "/plan/hokkaido-summer-itinerary/"],
 },
 {
 "path": "/things-to-do/onsen-etiquette/",
@@ -411,7 +411,7 @@ PAGES2 = [
     ("Can you go in an onsen with tattoos?", "It depends on the bath; check its policy or book a private bath."),
 ],
 "sources": [("Japan National Tourism Organization: onsen", "https://www.japan.travel/en/japans-local-treasures/onsen/"), SRC_NOBORI],
-"related": ["/destinations/noboribetsu/", "/destinations/lake-toya/", "/ski/niseko/"],
+"related": ["/destinations/noboribetsu/", "/destinations/lake-toya/", "/ski/niseko/", "/things-to-do/jozankei-onsen/"],
 },
 {
 "path": "/things-to-do/hokkaido-food/",
@@ -445,7 +445,7 @@ PAGES2 = [
     ("What food is Hokkaido famous for?", "Seafood (especially crab), miso ramen, soup curry, Genghis Khan lamb and dairy."),
 ],
 "sources": [("Sapporo Travel (official)", "https://www.sapporo.travel/en/")],
-"related": ["/destinations/sapporo/", "/destinations/otaru/", "/destinations/hakodate/"],
+"related": ["/destinations/sapporo/", "/destinations/otaru/", "/destinations/hakodate/", "/things-to-do/sapporo-ramen/", "/things-to-do/nijo-market/"],
 },
 {
 "path": "/things-to-do/winter-festivals/",

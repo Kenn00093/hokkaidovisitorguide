@@ -110,7 +110,7 @@ PAGES = [
     ("Does the Shinkansen go to Sapporo?", "Not yet. It ends at Shin-Hakodate-Hokuto; the Sapporo extension has been delayed."),
 ],
 "sources": [SRC_JRH_AIRPORT, ("New Chitose Airport", "https://www.new-chitose-airport.jp/en/")],
-"related": ["/plan/getting-around/", "/ski/new-chitose-to-niseko/", "/destinations/sapporo/"],
+"related": ["/plan/getting-around/", "/ski/new-chitose-to-niseko/", "/destinations/sapporo/", "/plan/tokyo-to-sapporo/", "/plan/new-chitose-airport/"],
 },
 {
 "path": "/plan/getting-around/",
@@ -187,7 +187,7 @@ PAGES = [
     ("Is Niseko on the Ikon Pass?", "Yes, and on the Mountain Collective."),
 ],
 "sources": [SRC_NISEKO_HOME, SRC_RUSUTSU, SRC_FURANO, SRC_KIRORO, SRC_TOMAMU, SRC_TEINE],
-"related": ["/ski/niseko/", "/ski/ski-season-dates/", "/where-to-stay/niseko/"],
+"related": ["/ski/niseko/", "/ski/ski-season-dates/", "/where-to-stay/niseko/", "/ski/skiing-with-kids/"],
 },
 {
 "path": "/ski/ski-season-dates/",
@@ -255,7 +255,7 @@ PAGES = [
     ("When is night skiing at Niseko?", "From 12 December 2026 to 22 March 2027."),
 ],
 "sources": [SRC_NISEKO, SRC_NISEKO_HOME],
-"related": ["/where-to-stay/niseko/", "/ski/new-chitose-to-niseko/", "/ski/rusutsu/"],
+"related": ["/where-to-stay/niseko/", "/ski/new-chitose-to-niseko/", "/ski/rusutsu/", "/ski/niseko-snow/", "/ski/niseko-vs-rusutsu/"],
 },
 {
 "path": "/ski/new-chitose-to-niseko/",
@@ -287,7 +287,7 @@ PAGES = [
     ("Do I need to book the Niseko bus?", "Yes. Most winter buses are reservation only."),
 ],
 "sources": [SRC_CHUO, SRC_JRH_AIRPORT, SRC_NISEKO_HOME],
-"related": ["/ski/niseko/", "/where-to-stay/niseko/", "/plan/getting-around/"],
+"related": ["/ski/niseko/", "/where-to-stay/niseko/", "/plan/getting-around/", "/plan/new-chitose-airport/"],
 },
 {
 "path": "/ski/rusutsu/",
@@ -318,7 +318,7 @@ PAGES = [
     ("Is Rusutsu near Niseko?", "Yes, about 30 to 40 minutes by road."),
 ],
 "sources": [SRC_RUSUTSU],
-"related": ["/ski/niseko/", "/ski/best-ski-resorts-hokkaido/", "/ski/ski-season-dates/"],
+"related": ["/ski/niseko/", "/ski/best-ski-resorts-hokkaido/", "/ski/ski-season-dates/", "/ski/niseko-vs-rusutsu/"],
 },
 {
 "path": "/ski/furano/",
@@ -463,7 +463,7 @@ PAGES = [
     ("How many days do you need in Sapporo?", "Two or three days covers the city with a day trip to Otaru."),
 ],
 "sources": [SRC_JRH_AIRPORT, SRC_SNOWFEST],
-"related": ["/things-to-do/sapporo-snow-festival/", "/destinations/otaru/", "/ski/sapporo-ski-resorts/"],
+"related": ["/things-to-do/sapporo-snow-festival/", "/destinations/otaru/", "/ski/sapporo-ski-resorts/", "/things-to-do/sapporo/", "/where-to-stay/sapporo/"],
 },
 {
 "path": "/destinations/otaru/",
@@ -578,7 +578,7 @@ PAGES = [
     ("Is the Sapporo Snow Festival free?", "Yes, entry to the main sites is free."),
 ],
 "sources": [("Sapporo Travel: January and February events", "https://www.sapporo.travel/en/event/event-list/?cssn%5B%5D=m-01"), SRC_SNOWFEST],
-"related": ["/destinations/sapporo/", "/destinations/otaru/", "/plan/best-time-to-visit/"],
+"related": ["/destinations/sapporo/", "/destinations/otaru/", "/plan/best-time-to-visit/", "/things-to-do/odori-park/"],
 },
 {
 "path": "/things-to-do/drift-ice/",
@@ -608,7 +608,7 @@ PAGES = [
     ("Is drift ice guaranteed?", "No. It depends on wind and temperature, and can move offshore overnight."),
 ],
 "sources": [SRC_AURORA],
-"related": ["/plan/best-time-to-visit/", "/plan/getting-around/", "/things-to-do/sapporo-snow-festival/"],
+"related": ["/plan/best-time-to-visit/", "/plan/getting-around/", "/things-to-do/sapporo-snow-festival/", "/destinations/kushiro-cranes/"],
 },
 {
 "path": "/things-to-do/furano-lavender/",
