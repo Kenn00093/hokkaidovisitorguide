@@ -6,7 +6,7 @@ SITE_TAGLINE = "A practical, up-to-date guide to skiing and travelling in Hokkai
 LANG = "en-CA"
 
 # While False, every page is noindex. Flip to True at launch (and submit the sitemap).
-SITE_LIVE = False
+SITE_LIVE = True
 
 NAV = [
     ("/plan/", "Plan your trip"),
