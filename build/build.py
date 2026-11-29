@@ -102,14 +102,14 @@ def layout(*, path, title, description, body, current="", schema=None, og_type="
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{description}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{og_image or SITE_URL + '/assets/logo-512.png'}">
+<meta property="og:image" content="{og_image or SITE_URL + '/assets/og-image.png'}">
 <meta name="theme-color" content="#17344F">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Zen+Maru+Gothic:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nunito:wght@700;800&display=swap">
 <link rel="stylesheet" href="/style.css?v={CSS_VERSION}">
 {schema_html}
 </head>
@@ -118,8 +118,7 @@ def layout(*, path, title, description, body, current="", schema=None, og_type="
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="/" aria-label="{SITE_NAME} home">
-      <img src="/assets/logo-mark.svg" width="44" height="44" alt="">
-      <span class="brand-word"><b>Hokkaido</b><span>Visitor Guide</span></span>
+      <picture><source srcset="/assets/logo-white.svg" media="(prefers-color-scheme: dark)"><img src="/assets/logo.svg" width="180" height="46" alt="{SITE_NAME}"></picture>
     </a>
     <nav aria-label="Main">
       <ul class="nav">
