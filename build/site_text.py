@@ -3,7 +3,7 @@
 SITE_NAME = "Hokkaido Visitor Guide"
 
 # Hero photo to be chosen from Wikimedia Commons (verify licence) before launch.
-HOME_IMG_DATA = None
+HOME_IMG_DATA = {"title": "Mount Yōtei from Niseko Annupuri (33253188670).jpg", "license": "CC BY 2.0", "artist": "MIKI Yoshihito", "w": 1280, "h": 720, "alt": "Snow-covered Mount Yōtei seen across the ski slopes of Niseko Annupuri"}
 
 HOME_TITLE = "Hokkaido Visitor Guide: Skiing, Sapporo and Travelling in Hokkaido"
 HOME_DESC = ("A practical, up-to-date guide to Hokkaido: Niseko and the other ski resorts, Sapporo, the Snow Festival, "
