@@ -435,7 +435,7 @@ PAGES2 = [
 <h2 id="lamb">Genghis Khan</h2>
 <p>Lamb and vegetables grilled on a dome-shaped pan at your table, best in a smoky Susukino restaurant or at the Sapporo Beer Garden.</p>
 <h2 id="seafood">Seafood</h2>
-<p>Crab, sea urchin, salmon roe and scallops. Try a kaisendon (seafood rice bowl) at Sapporo's Nijo Market or the Hakodate Morning Market, and sushi in <a href="/destinations/otaru/">Otaru</a>.</p>
+<p>Crab, sea urchin, salmon roe and scallops. Try a kaisendon (seafood rice bowl) at Sapporo's Nijo Market or the <a href="/destinations/hakodate/">Hakodate Morning Market</a>, and sushi in <a href="/destinations/otaru/">Otaru</a>.</p>
 <h2 id="dairy">Dairy and sweets</h2>
 <p>Hokkaido milk soft-serve, cheese and the famous chocolates and cookies sold as souvenirs at New Chitose Airport.</p>
 """ + tours("Sapporo food tour", "Sapporo food tours") + """
