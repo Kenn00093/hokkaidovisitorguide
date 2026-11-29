@@ -98,7 +98,7 @@ PAGES = [
 "body": """
 <h2 id="fly">Flying in</h2>
 <p>New Chitose Airport has direct international flights from across East and Southeast Asia, and very frequent domestic flights from Tokyo (Haneda and Narita), Osaka and other cities. Travellers from North America, Europe and Australia usually connect through Tokyo or another Asian hub. Hakodate, Asahikawa, Kushiro and Memanbetsu (for Abashiri) also have airports with domestic flights.</p>
-<p><!-- AFFILIATE: hvg-getting-there-aviasales --><a href="https://www.new-chitose-airport.jp/en/" rel="noopener" target="_blank">New Chitose Airport flight information</a></p>
+<p class="book"><!-- TP hvg-getting-there-aviasales --><a href="https://aviasales.tpx.lu/vPBiwPBH" {AFF}>Search flights to Sapporo (New Chitose) on Aviasales</a></p>
 <h2 id="train">By train from Tokyo</h2>
 <p>The Hokkaido Shinkansen runs from Tokyo through the undersea Seikan Tunnel to Shin-Hakodate-Hokuto, outside Hakodate. The extension to Sapporo has been delayed well beyond its original 2030 target, so for now you change to a limited express for the last stretch. It is a scenic trip but a long one: about 7 hours 45 minutes to Sapporo. The Japan Rail Pass covers it; the <a href="/plan/getting-around/">Hokkaido Rail Pass</a> does not cover the Shinkansen.</p>
 <h2 id="airport">From New Chitose to Sapporo and the ski resorts</h2>
@@ -133,12 +133,15 @@ PAGES = [
 <tr><td>7 consecutive days</td><td>&yen;28,000</td><td>&yen;29,000</td></tr>
 <tr><td>10 consecutive days</td><td>&yen;37,000</td><td>&yen;38,000</td></tr></tbody></table>
 <p>It pays off on long trips, such as Sapporo to Hakodate and back, or a loop through Asahikawa, Furano and the east. For a stay based in Sapporo with a day trip to Otaru, single tickets are cheaper.</p>
-<p><!-- AFFILIATE: hvg-getting-around-klook-railpass --><a href="https://www.jrhokkaido.co.jp/global/english/ticket/railpass/" rel="noopener" target="_blank">Buy the Hokkaido Rail Pass from JR Hokkaido</a></p>
+<p class="book"><!-- TP hvg-getting-around-klook-railpass --><a href="https://klook.tpx.lu/Ikz8E4LD" {AFF}>Hokkaido Rail Pass on Klook</a> &middot; <a href="https://www.jrhokkaido.co.jp/global/english/ticket/railpass/" rel="noopener" target="_blank">or direct from JR Hokkaido</a></p>
 <h2 id="airport">The airport train</h2>
 <p>From New Chitose Airport, JR Rapid Airport trains run to Sapporo several times an hour. The fastest Special Rapid takes 33 minutes and the regular Rapid about 37 minutes; some trains continue to Otaru.</p>
 <h2 id="driving">Driving</h2>
 <p>Outside the cities, Hokkaido is built for driving: long, quiet roads and towns far apart. You need an International Driving Permit (or a translation for some licences) to rent a car in Japan. In winter, rental cars come with winter tyres, but roads can be icy and mountain passes close in storms. If you have not driven on snow before, take the bus to the ski resorts.</p>
-<p><!-- AFFILIATE: hvg-getting-around-discovercars --></p>
+<p class="book"><a href="https://www.discovercars.com/japan?a_aid=panamaexpatlife&amp;data1=hokkaidovisitorguide" {AFF}>Compare car rental in Hokkaido on Discover Cars</a></p>
+<h2 id="data">Mobile data</h2>
+<p>A Japan eSIM is the easiest way to stay online for maps and bus times; set it up before you fly.</p>
+<p class="book"><!-- TP hvg-plan-airalo --><a href="https://airalo.tpx.lu/XH5IR2ud" {AFF}>Japan eSIMs on Airalo</a></p>
 """,
 "faq": [
     ("Is the Hokkaido Rail Pass worth it?", "Yes for long trips around the island; no if you mostly stay in Sapporo and Otaru."),
@@ -272,7 +275,7 @@ PAGES = [
 <p>In winter, several companies run buses from the domestic terminal at New Chitose to Hirafu, Niseko Village, Annupuri and Hanazono, and some from Sapporo hotels. Hokkaido Chuo Bus timetabled about 3 hours 33 minutes to the Hirafu Welcome Center in the 2025-26 season; its online reservations close at 18:00 the day before. Fares for 2026-27 were not all published when we checked, so check the operator.</p>
 <h2 id="private">Private transfers</h2>
 <p>A private car or van picks you up at arrivals and drops you at your accommodation. It costs more but suits groups with lots of gear, and late arrivals after the last bus.</p>
-<p><!-- AFFILIATE: hvg-niseko-transfer-kiwitaxi --></p>
+<p class="book"><!-- TP hvg-niseko-transfer-kiwitaxi --><a href="https://kiwitaxi.tpx.lu/UEQNRjDI" {AFF}>Book a private airport transfer on Kiwitaxi</a> &middot; <!-- TP hvg-niseko-klook --><a href="https://klook.tpx.lu/8Bpt3Y9j" {AFF}>Niseko buses and lift deals on Klook</a></p>
 <h2 id="train">By train</h2>
 <p>Take the Rapid Airport to Otaru (some trains run through), then a local train to Kutchan or Niseko station, then a bus or taxi. It works, but with skis and luggage the bus is easier.</p>
 <h2 id="drive">Driving</h2>
@@ -454,7 +457,7 @@ PAGES = [
 """ + tours("Sapporo food tour", "Sapporo food tours") + """
 <h2 id="day-trips">Day trips</h2>
 <p><a href="/destinations/otaru/">Otaru</a> is about 30 to 45 minutes by train. Jozankei hot springs are an hour by bus. In winter, <a href="/ski/sapporo-ski-resorts/">Teine and Kokusai</a> are day-trip ski hills.</p>
-""" + tours("Sapporo day trip", "Day trips from Sapporo"),
+""" + tours("Sapporo day trip", "Day trips from Sapporo") + '<p class="book"><!-- TP hvg-sapporo-klook --><a href="https://klook.tpx.lu/3wZUQAib" {AFF}>Sapporo tours and tickets on Klook</a></p>',
 "faq": [
     ("How many days do you need in Sapporo?", "Two or three days covers the city with a day trip to Otaru."),
 ],
@@ -625,7 +628,7 @@ PAGES = [
 <p>Lavender varieties flower one after another, so the season lasts several weeks. Okamurasaki, the variety with the most acreage in Furano, peaks in mid July. The Furano Tourism Association posts bloom reports through the season.</p>
 <h2 id="farms">Where to see it</h2>
 <p><strong>Farm Tomita</strong> in Nakafurano has several flower fields, including the rainbow-striped Irodori field, plus cafés and shops. <strong>Lavender East</strong>, about four kilometres away, is the largest single field in Furano and opens only in the lavender season.</p>
-""" + tours("Furano lavender", "Lavender tours from Sapporo") + """
+""" + tours("Furano lavender", "Lavender tours from Sapporo") + '<p class="book"><!-- TP hvg-furano-klook --><a href="https://klook.tpx.lu/EYou785R" {AFF}>Furano and Biei tours on Klook</a></p>' + """
 <h2 id="getting-there">Getting there</h2>
 <p>In summer the Furano-Biei Norokko train stops at the seasonal Lavender Farm station, about seven minutes' walk from Farm Tomita. Day tours run from Sapporo, and a car gives you the most freedom to add <a href="/destinations/furano-and-biei/">Biei's hills</a>.</p>
 """,
