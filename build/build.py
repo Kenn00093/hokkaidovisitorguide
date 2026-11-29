@@ -15,6 +15,8 @@ from pathlib import Path
 
 from config import LANG, NAV, SECTIONS, SITE_LIVE, SITE_NAME, SITE_TAGLINE, SITE_URL
 from content import PAGES
+from content2 import PAGES2
+PAGES = PAGES + PAGES2
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site"
