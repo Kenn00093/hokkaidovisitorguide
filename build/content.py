@@ -101,6 +101,7 @@ PAGES = [
 <h2 id="fly">Flying in</h2>
 <p>New Chitose Airport has direct international flights from across East and Southeast Asia, and very frequent domestic flights from Tokyo (Haneda and Narita), Osaka and other cities. Travellers from North America, Europe and Australia usually connect through Tokyo or another Asian hub. <a href="/destinations/hakodate/">Hakodate</a>, Asahikawa, Kushiro and Memanbetsu (for Abashiri) also have airports with domestic flights.</p>
 <p class="book"><!-- TP hvg-getting-there-aviasales --><a href="https://aviasales.tpx.lu/vPBiwPBH" {AFF}>Search flights to Sapporo (New Chitose) on Aviasales</a></p>
+<p>Winter storms regularly delay and cancel flights in and out of New Chitose. If you fly several times a year, an annual <a href="https://airhelp.tpx.lu/55XVXs4l" {AFF}>AirHelp+ or TravelPass membership</a> pays set amounts for covered disruptions and lowers or removes AirHelp's fee when you claim airline compensation. It isn't a replacement for travel insurance.</p>
 <h2 id="train">By train from Tokyo</h2>
 <p>The Hokkaido Shinkansen runs from Tokyo through the undersea Seikan Tunnel to Shin-Hakodate-Hokuto, outside Hakodate. The extension to Sapporo has been delayed well beyond its original 2030 target, so for now you change to a limited express for the last stretch. It is a scenic trip but a long one: about 7 hours 45 minutes to Sapporo. The Japan Rail Pass covers it; the <a href="/plan/getting-around/">Hokkaido Rail Pass</a> does not cover the Shinkansen.</p>
 <h2 id="okinawa">Combining Hokkaido and Okinawa</h2>
