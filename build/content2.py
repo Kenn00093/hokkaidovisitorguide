@@ -4,8 +4,26 @@ from content import AFF, CHECKED, gyg, viator, tours
 KLOOK_SAPPORO = f'<!-- TP hvg-sapporo-klook --><a href="https://klook.tpx.lu/3wZUQAib" {AFF}>Sapporo tours and tickets on Klook</a>'
 KLOOK_FURANO = f'<!-- TP hvg-furano-klook --><a href="https://klook.tpx.lu/EYou785R" {AFF}>Furano and Biei tours on Klook</a>'
 RAILPASS = f'<!-- TP hvg-getting-around-klook-railpass --><a href="https://klook.tpx.lu/Ikz8E4LD" {AFF}>Hokkaido Rail Pass on Klook</a>'
-CARS = f'<a href="https://www.discovercars.com/japan?a_aid=panamaexpatlife&amp;data1=hokkaidovisitorguide" {AFF}>Compare car rental in Hokkaido on Discover Cars</a>'
-ESIM = f'<!-- TP hvg-plan-airalo --><a href="https://airalo.tpx.lu/XH5IR2ud" {AFF}>Japan eSIMs on Airalo</a>'
+from urllib.parse import quote as _q
+
+# Travelpayouts full links (project Hokkaidovisitorguide, trs 608666). tracking.py sets
+# sub_id to hvg-<page>-<brand> at build time. Brand: (campaign_id, p).
+TP_FULL = {"qeeq": (172, 4845), "economybookings": (10, 2018), "saily": (629, 8979), "yesim": (224, 5998),
+           "radicalstorage": (209, 5867), "welcomepickups": (627, 8919)}
+
+
+def tpf(brand, url, label):
+    c, p = TP_FULL[brand]
+    return (f'<a href="https://tp.media/r?campaign_id={c}&marker=796656&p={p}&trs=608666'
+            f'&u={_q(url, safe="")}" {AFF}>{label}</a>')
+
+
+CARS_MORE = (f' &middot; {tpf("qeeq", "https://www.qeeq.com/", "on QEEQ")}'
+             f' &middot; {tpf("economybookings", "https://www.economybookings.com/", "on EconomyBookings")}')
+ESIM_MORE = (f' &middot; {tpf("saily", "https://saily.com/esim-japan/", "on Saily")}'
+             f' &middot; {tpf("yesim", "https://yesim.app/", "on Yesim")}')
+CARS = f'<a href="https://www.discovercars.com/japan?a_aid=panamaexpatlife&amp;data1=hokkaidovisitorguide" {AFF}>Compare car rental in Hokkaido on Discover Cars</a>' + CARS_MORE
+ESIM = f'<!-- TP hvg-plan-airalo --><a href="https://airalo.tpx.lu/XH5IR2ud" {AFF}>Japan eSIMs on Airalo</a>' + ESIM_MORE
 
 SRC_NISEKO_RULES = ("Niseko United: Niseko Rules", "https://www.niseko.ne.jp/en/niseko/niseko-rules/")
 SRC_NISEKO_BC = ("Niseko United: the backcountry system explained", "https://niseko.ne.jp/en/news/nisekos-backcountry-system-explained")

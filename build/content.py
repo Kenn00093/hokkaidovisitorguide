@@ -13,6 +13,18 @@ No hotel affiliate links until a hotel programme approves the site.
 AFF = 'rel="sponsored nofollow noopener" target="_blank"'
 CHECKED = "2026-11-29"
 
+from urllib.parse import quote as _q
+
+# Travelpayouts full links (project Hokkaidovisitorguide, trs 608666); tracking.py sets sub_id hvg-<page>-<brand>.
+_TPF = {"qeeq": (172, 4845), "economybookings": (10, 2018), "saily": (629, 8979), "yesim": (224, 5998)}
+
+
+def _tpf(brand, url, label):
+    c, p = _TPF[brand]
+    return (f'<a href="https://tp.media/r?campaign_id={c}&marker=796656&p={p}&trs=608666'
+            f'&u={_q(url, safe="")}" rel="sponsored nofollow noopener" target="_blank">{label}</a>')
+
+
 
 def gyg(q, label):
     from urllib.parse import quote
@@ -143,10 +155,10 @@ PAGES = [
 <p>From New Chitose Airport, JR Rapid Airport trains run to Sapporo several times an hour. The fastest Special Rapid takes 33 minutes and the regular Rapid about 37 minutes; some trains continue to Otaru.</p>
 <h2 id="driving">Driving</h2>
 <p>Outside the cities, Hokkaido is built for driving: long, quiet roads and towns far apart. You need an International Driving Permit (or a translation for some licences) to rent a car in Japan. In winter, rental cars come with winter tyres, but roads can be icy and mountain passes close in storms. If you have not driven on snow before, take the bus to the ski resorts. More in <a href="/plan/driving-in-hokkaido/">driving in Hokkaido</a>.</p>
-<p class="book"><a href="https://www.discovercars.com/japan?a_aid=panamaexpatlife&amp;data1=hokkaidovisitorguide" {AFF}>Compare car rental in Hokkaido on Discover Cars</a></p>
+<p class="book"><a href="https://www.discovercars.com/japan?a_aid=panamaexpatlife&amp;data1=hokkaidovisitorguide" {AFF}>Compare car rental in Hokkaido on Discover Cars</a> &middot; """ + _tpf("qeeq", "https://www.qeeq.com/", "on QEEQ") + " &middot; " + _tpf("economybookings", "https://www.economybookings.com/", "on EconomyBookings") + """</p>
 <h2 id="data">Mobile data</h2>
 <p>A Japan eSIM is the easiest way to stay online for maps and bus times; set it up before you fly.</p>
-<p class="book"><!-- TP hvg-plan-airalo --><a href="https://airalo.tpx.lu/XH5IR2ud" {AFF}>Japan eSIMs on Airalo</a></p>
+<p class="book"><!-- TP hvg-plan-airalo --><a href="https://airalo.tpx.lu/XH5IR2ud" {AFF}>Japan eSIMs on Airalo</a> &middot; """ + _tpf("saily", "https://saily.com/esim-japan/", "on Saily") + " &middot; " + _tpf("yesim", "https://yesim.app/", "on Yesim") + """</p>
 """,
 "faq": [
     ("Is the Hokkaido Rail Pass worth it?", "Yes for long trips around the island; no if you mostly stay in Sapporo and Otaru."),
