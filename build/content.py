@@ -13,6 +13,8 @@ No hotel affiliate links until a hotel programme approves the site.
 AFF = 'rel="sponsored nofollow noopener" target="_blank"'
 CHECKED = "2026-11-29"
 
+from insurance import insurance_table
+
 from urllib.parse import quote as _q
 
 # Travelpayouts full links (project Hokkaidovisitorguide, trs 608666); tracking.py sets sub_id hvg-<page>-<brand>.
@@ -113,7 +115,7 @@ PAGES = [
 <h2 id="fly">Flying in</h2>
 <p>New Chitose Airport has direct international flights from across East and Southeast Asia, and very frequent domestic flights from Tokyo (Haneda and Narita), Osaka and other cities. Travellers from North America, Europe and Australia usually connect through Tokyo or another Asian hub. <a href="/destinations/hakodate/">Hakodate</a>, Asahikawa, Kushiro and Memanbetsu (for Abashiri) also have airports with domestic flights.</p>
 <p class="book"><!-- TP hvg-getting-there-aviasales --><a href="https://aviasales.tpx.lu/vPBiwPBH" {AFF}>Search flights to Sapporo (New Chitose) on Aviasales</a></p>
-<p>Japan's national health insurance doesn't cover visitors, so buy travel medical insurance before you fly, especially for a ski trip; check that skiing and snowboarding are included. <a href="https://genki.world/products/traveler?with=panamaexpatlife" {AFF}>Genki Traveler</a> is travel health insurance sold monthly for people up to 69.</p>
+<p>Japan's national health insurance doesn't cover visitors, so buy travel medical insurance before you fly, especially for a ski trip; check that skiing and snowboarding are included. Our <a href="/plan/travel-insurance/">Hokkaido travel insurance guide</a> compares the options. <a href="https://genki.world/products/traveler?with=panamaexpatlife" {AFF}>Genki Traveler</a> is travel health insurance sold monthly for people up to 69.</p>
 <p>Winter storms regularly delay and cancel flights in and out of New Chitose. If you fly several times a year, an annual <a href="https://airhelp.tpx.lu/55XVXs4l" {AFF}>AirHelp+ or TravelPass membership</a> pays set amounts for covered disruptions and lowers or removes AirHelp's fee when you claim airline compensation. It isn't a replacement for travel insurance.</p>
 <h2 id="train">By train from Tokyo</h2>
 <p>The Hokkaido Shinkansen runs from Tokyo through the undersea Seikan Tunnel to Shin-Hakodate-Hokuto, outside Hakodate. The extension to Sapporo has been delayed well beyond its original 2030 target, so for now you change to a limited express for the last stretch. It is a scenic trip but a long one: about 7 hours 45 minutes to Sapporo. The Japan Rail Pass covers it; the <a href="/plan/getting-around/">Hokkaido Rail Pass</a> does not cover the Shinkansen.</p>
@@ -689,6 +691,52 @@ PAGES = [
 ],
 "sources": [SRC_NISEKO_HOME],
 "related": ["/ski/niseko/", "/ski/new-chitose-to-niseko/", "/ski/best-ski-resorts-hokkaido/"],
+},
+{
+"path": "/plan/travel-insurance/",
+"title": "Travel Insurance for Hokkaido and Ski Trips to Japan: What to Check",
+"h1": "Travel insurance for Hokkaido",
+"kicker": "Plan your trip",
+"description": "Travel insurance for Hokkaido: why visitors need medical cover in Japan, what ski and off-piste cover to look for, backcountry rescue costs, and the main options side by side.",
+"lead": "Japan strongly recommends that every visitor has travel insurance, because you pay the full cost of any treatment yourself. For Hokkaido, check the skiing rules first: many policies cover marked runs but not off-piste, and a rescue in Niseko's backcountry costs at least &yen;100,000.",
+"checked": "2026-12-21",
+"facts": [
+    ("Required", "No, but strongly recommended"),
+    ("Check first", "Off-piste and backcountry skiing"),
+    ("Niseko backcountry rescue", "From &yen;100,000"),
+    ("Ambulance", "Call 119"),
+],
+"body": """
+<h2 id="why">Why you need it in Japan</h2>
+<p>Medical care in Japan is very good but can be expensive, and Japan's national health insurance doesn't cover visitors. Since 2021, foreigners with unpaid medical bills in Japan may be refused entry on a later trip.</p>
+<h2 id="skiing">Skiing and snowboarding cover</h2>
+<p>Most skiers come to Hokkaido for powder, and that is where policies differ most.</p>
+<ul>
+<li><b>Marked runs:</b> usually covered, but confirm that skiing and snowboarding are on the policy's list.</li>
+<li><b>Off-piste and backcountry:</b> often excluded. Neither SafetyWing's Nomad Insurance Essential nor Genki Traveler covers off-piste skiing, and SafetyWing's adventure sports add-on doesn't change that. If you plan to use <a href="/ski/niseko-backcountry-gates/">Niseko's gates</a> or ski <a href="/ski/asahidake/">Asahidake</a>, look for a specialist ski policy that names off-piste or backcountry skiing.</li>
+<li><b>Search and rescue:</b> a separate cost from medical treatment. Niseko charges at least &yen;100,000 for search and rescue in the backcountry, and SafetyWing excludes it.</li>
+</ul>
+<h2 id="what">What else to look for</h2>
+<ul>
+<li><b>Cashless treatment,</b> where the insurer pays the hospital directly. Otherwise you may have to pay up front, and some clinics don't take credit cards.</li>
+<li><b>Delays and cancellation:</b> winter storms regularly disrupt flights at New Chitose. Travel medical plans may cover only a little of this, so check if you've prepaid a ski package. See <a href="/plan/getting-there/">getting to Hokkaido</a> for flight disruption cover.</li>
+<li><b>Ski gear and rentals:</b> check the limits for lost or damaged equipment.</li>
+<li><b>Your credit card:</b> some include travel insurance, so see what you already have.</li>
+</ul>
+<h2 id="options">Insurance options compared</h2>
+<p>The first two are for trips. The last two are for people moving to Japan or staying long term.</p>
+""" + insurance_table("moving to Japan") + """
+<p>Read the full policy wording before you buy, especially the sports, age and pre-existing condition rules.</p>
+<h2 id="when">When to buy</h2>
+<p>Buy when you book, so that any cancellation cover starts early. If you're already in Japan, the national tourism organization lists policies you can buy after arrival.</p>
+""",
+"faq": [
+    ("Do I need travel insurance to visit Hokkaido?", "It isn't mandatory, but Japan strongly recommends it. Visitors pay the full cost of medical treatment themselves."),
+    ("Does travel insurance cover off-piste skiing in Niseko?", "Often not. SafetyWing's Nomad Insurance Essential and Genki Traveler both exclude off-piste skiing, so look for a specialist ski policy if you plan to leave the marked runs."),
+    ("How much does a backcountry rescue cost in Niseko?", "At least &yen;100,000, according to the official Niseko Rules."),
+],
+"sources": [("JNTO: travel insurance (official)", "https://www.japan.travel/en/plan/travel-insurance-in-japan/"), ("Niseko United: Niseko Rules", "https://www.niseko.ne.jp/en/niseko-rules/"), ("SafetyWing: Nomad Insurance policy wording", "https://safetywing.com/nomad-insurance/policy"), ("Genki: what Genki Traveler covers", "https://help.genki.world/en/articles/10769959-what-is-covered-by-genki-traveler"), ("Genki: sports cover", "https://help.genki.world/en/articles/10770036-sports-with-genki-traveler")],
+"related": ["/ski/planning-a-ski-trip/", "/ski/niseko-backcountry-gates/", "/plan/getting-there/"],
 },
 ]
 

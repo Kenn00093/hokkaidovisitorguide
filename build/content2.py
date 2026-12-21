@@ -70,6 +70,7 @@ PAGES2 = [
 <p>Local experts update the Niseko Avalanche Information every morning, and it is posted online and at the gates. Read it before you go, and remember that once you pass through a gate you have left the resort and are responsible for yourself.</p>
 <h2 id="guide">Go with a guide</h2>
 <p>Unless you know the terrain and have avalanche training, book a guide. They know which gates are open, where the snow is safe and how to get back to the lifts.</p>
+<p>Many travel policies exclude off-piste skiing and rescue, so check yours first: see <a href="/plan/travel-insurance/">travel insurance for Hokkaido</a>.</p>
 """ + tours("Niseko backcountry", "Niseko guided backcountry") + """
 <p>See <a href="/ski/niseko/">skiing in Niseko</a> for passes and the four areas.</p>
 """,
@@ -136,6 +137,7 @@ PAGES2 = [
 <p>Peak weeks book out early. Check whether your accommodation has a shuttle to the lifts and whether it includes breakfast. Then fly into New Chitose: <a href="/plan/getting-there/">how to get to Hokkaido</a>.</p>
 <h2 id="transfer">4. Book the airport transfer</h2>
 <p>Most resort buses need a reservation. See <a href="/ski/new-chitose-to-niseko/">New Chitose to Niseko</a> for bus and private transfer options.</p>
+<p>Sort out <a href="/plan/travel-insurance/">travel insurance</a> now too, and check that it covers the kind of skiing you plan to do.</p>
 <h2 id="lessons">5. Lessons, rentals and passes</h2>
 <p>Ski schools teaching in English fill up first in peak weeks. Rentals and lift passes can usually be bought on arrival, but online passes are often cheaper, and multi-day packages can be pre-booked.</p>
 """ + tours("Niseko ski rental", "Ski rental and lessons") + """
