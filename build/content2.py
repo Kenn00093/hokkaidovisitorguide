@@ -138,6 +138,7 @@ PAGES2 = [
 <h2 id="transfer">4. Book the airport transfer</h2>
 <p>Most resort buses need a reservation. See <a href="/ski/new-chitose-to-niseko/">New Chitose to Niseko</a> for bus and private transfer options.</p>
 <p>Sort out <a href="/plan/travel-insurance/">travel insurance</a> now too, and check that it covers the kind of skiing you plan to do.</p>
+<p>Staying for the whole season? Sort out <a href="/plan/getting-your-mail/">your mail</a> before you leave home.</p>
 <h2 id="lessons">5. Lessons, rentals and passes</h2>
 <p>Ski schools teaching in English fill up first in peak weeks. Rentals and lift passes can usually be bought on arrival, but online passes are often cheaper, and multi-day packages can be pre-booked.</p>
 """ + tours("Niseko ski rental", "Ski rental and lessons") + """
