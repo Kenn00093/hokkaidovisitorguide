@@ -230,7 +230,7 @@ PAGES3 = [
 ],
 "body": """
 <h2 id="table">Monthly averages</h2>
-<table>
+<div class="table-wrap"><table>
 <thead><tr><th>Month</th><th>Average high</th><th>Average low</th><th>Rain/snow (mm)</th><th>Snowfall (cm)</th></tr></thead>
 <tbody>
 <tr><td>January</td><td>&minus;0.4&deg;C</td><td>&minus;6.4&deg;C</td><td>108</td><td>137</td></tr>
@@ -246,7 +246,7 @@ PAGES3 = [
 <tr><td>November</td><td>8.7&deg;C</td><td>1.6&deg;C</td><td>114</td><td>30</td></tr>
 <tr><td>December</td><td>2.0&deg;C</td><td>&minus;4.0&deg;C</td><td>115</td><td>113</td></tr>
 </tbody>
-</table>
+</table></div>
 <p>Source: Japan Meteorological Agency, Sapporo station, 1991&ndash;2020 normals.</p>
 <h2 id="seasons">What to expect and what to wear</h2>
 <ul>
@@ -775,7 +775,7 @@ PAGES3 = [
 ],
 "body": """
 <h2 id="compare">At a glance</h2>
-<table>
+<div class="table-wrap"><table>
 <thead><tr><th></th><th>Niseko United</th><th>Rusutsu</th></tr></thead>
 <tbody>
 <tr><td>Layout</td><td>Four resorts on Mt Niseko Annupuri</td><td>One resort, three mountains</td></tr>
@@ -785,7 +785,7 @@ PAGES3 = [
 <tr><td>Multi-resort passes</td><td>Ikon, Mountain Collective</td><td>Epic</td></tr>
 <tr><td>Night skiing</td><td>12 Dec 2026 to 22 Mar 2027</td><td>16:00 to 20:00, mid Dec to 30 Mar</td></tr>
 </tbody>
-</table>
+</table></div>
 <h2 id="niseko">Choose Niseko if&hellip;</h2>
 <ul>
 <li>You want the classic Japanese powder trip with lots of terrain and backcountry gates.</li>

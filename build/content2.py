@@ -99,10 +99,10 @@ PAGES2 = [
 <h2 id="skiing">What the skiing is like</h2>
 <p>The ropeway climbs from Asahidake Onsen to Sugatami station at about 1,600 metres. From there, skiers take long runs back through the trees. Because it is high and inland, the snow stays very cold and light, but storms bring low visibility and some routes involve traversing. It suits strong skiers, ideally with a guide.</p>
 <h2 id="fares">Ropeway fares</h2>
-<table><thead><tr><th>Ticket</th><th>Regular season (1 Nov to 31 May)</th><th>Peak season (1 Jun to 31 Oct)</th></tr></thead><tbody>
+<div class="table-wrap"><table><thead><tr><th>Ticket</th><th>Regular season (1 Nov to 31 May)</th><th>Peak season (1 Jun to 31 Oct)</th></tr></thead><tbody>
 <tr><td>Adult return</td><td>&yen;2,800</td><td>&yen;3,500</td></tr>
 <tr><td>Adult one way</td><td>&yen;1,700</td><td>&yen;2,200</td></tr>
-<tr><td>Elementary pupil return</td><td>&yen;1,750</td><td>&yen;1,750</td></tr></tbody></table>
+<tr><td>Elementary pupil return</td><td>&yen;1,750</td><td>&yen;1,750</td></tr></tbody></table></div>
 <p>Operating hours change through the year; check the ropeway's site on the day.</p>
 <h2 id="getting-there">Getting there</h2>
 <p>Asahidake Onsen is about an hour by bus from Asahikawa Airport. Many skiers base themselves in Asahikawa and combine Asahidake with Kamui Ski Links and Furano. In summer the ropeway is the start of hikes in Daisetsuzan National Park.</p>

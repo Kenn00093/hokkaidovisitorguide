@@ -148,10 +148,10 @@ PAGES = [
 "body": """
 <h2 id="rail-pass">The Hokkaido Rail Pass</h2>
 <p>The pass covers JR Hokkaido trains (but not the Hokkaido Shinkansen) for consecutive days. Children aged 6 to 11 pay half. It is sold to non-Japanese passport holders visiting as temporary visitors, and you show your passport when you collect it.</p>
-<table><thead><tr><th>Pass</th><th>Adult, in advance</th><th>Adult, at a station</th></tr></thead><tbody>
+<div class="table-wrap"><table><thead><tr><th>Pass</th><th>Adult, in advance</th><th>Adult, at a station</th></tr></thead><tbody>
 <tr><td>5 consecutive days</td><td>&yen;22,000</td><td>&yen;23,000</td></tr>
 <tr><td>7 consecutive days</td><td>&yen;28,000</td><td>&yen;29,000</td></tr>
-<tr><td>10 consecutive days</td><td>&yen;37,000</td><td>&yen;38,000</td></tr></tbody></table>
+<tr><td>10 consecutive days</td><td>&yen;37,000</td><td>&yen;38,000</td></tr></tbody></table></div>
 <p>It pays off on long trips, such as Sapporo to Hakodate and back, or a loop through Asahikawa, Furano and the east. For a stay based in Sapporo with a day trip to Otaru, single tickets are cheaper.</p>
 <p class="book"><!-- TP hvg-getting-around-klook-railpass --><a href="https://klook.tpx.lu/Ikz8E4LD" {AFF}>Hokkaido Rail Pass on Klook</a> &middot; <a href="https://www.jrhokkaido.co.jp/global/english/ticket/railpass/" rel="noopener" target="_blank">or direct from JR Hokkaido</a></p>
 <h2 id="airport">The airport train</h2>
@@ -188,13 +188,13 @@ PAGES = [
 ],
 "body": """
 <h2 id="compare">At a glance</h2>
-<table><thead><tr><th>Resort</th><th>Best for</th><th>From New Chitose</th></tr></thead><tbody>
+<div class="table-wrap"><table><thead><tr><th>Resort</th><th>Best for</th><th>From New Chitose</th></tr></thead><tbody>
 <tr><td><a href="/ski/niseko/">Niseko United</a></td><td>Size, nightlife, ski schools in English</td><td>About 3 h by bus</td></tr>
 <tr><td><a href="/ski/rusutsu/">Rusutsu</a></td><td>Tree runs, families, fewer crowds</td><td>About 2 h</td></tr>
 <tr><td><a href="/ski/kiroro/">Kiroro</a></td><td>Deep snow, combine with Otaru</td><td>About 1 h 30 min</td></tr>
 <tr><td><a href="/ski/furano/">Furano</a></td><td>Dry powder, a real town, kids ski free</td><td>About 2 h 30 min</td></tr>
 <tr><td><a href="/ski/tomamu/">Tomamu</a></td><td>All-in-one resort, Ice Village</td><td>About 1 h 30 min by train</td></tr>
-<tr><td><a href="/ski/sapporo-ski-resorts/">Teine and Kokusai</a></td><td>Day trips from Sapporo</td><td>Under 2 h</td></tr></tbody></table>
+<tr><td><a href="/ski/sapporo-ski-resorts/">Teine and Kokusai</a></td><td>Day trips from Sapporo</td><td>Under 2 h</td></tr></tbody></table></div>
 <p>Travel times are approximate and longer in heavy snow.</p>
 <h2 id="choose">How to choose</h2>
 <p>First trip, mixed group, or want bars and restaurants on foot: Niseko. Skiing every day and want less of a scene: Rusutsu or Kiroro. Want colder snow and a Japanese town: Furano. Want everything in one resort with no driving: Tomamu or Rusutsu. Many skiers combine two, such as Niseko and Rusutsu, which are close together. Step-by-step planning: <a href="/ski/planning-a-ski-trip/">how to plan a Hokkaido ski trip</a>.</p>
@@ -224,14 +224,14 @@ PAGES = [
 ],
 "body": """
 <h2 id="dates">2026-27 season dates</h2>
-<table><thead><tr><th>Resort</th><th>Opens</th><th>Closes</th></tr></thead><tbody>
+<div class="table-wrap"><table><thead><tr><th>Resort</th><th>Opens</th><th>Closes</th></tr></thead><tbody>
 <tr><td>Niseko: Grand Hirafu, Annupuri</td><td>28 Nov 2026</td><td>5 May 2027</td></tr>
 <tr><td>Niseko: Hanazono</td><td>28 Nov 2026</td><td>11 Apr 2027</td></tr>
 <tr><td>Niseko Village</td><td>28 Nov 2026</td><td>4 Apr 2027</td></tr>
 <tr><td>Kiroro</td><td>28 Nov 2026</td><td>5 May 2027 (tentative)</td></tr>
 <tr><td>Tomamu ski area</td><td>1 Dec 2026</td><td>5 Apr 2027</td></tr>
 <tr><td>Rusutsu (regular season)</td><td>19 Dec 2026</td><td>14 Mar 2027</td></tr>
-<tr><td>Sapporo Teine</td><td>Late Nov 2026</td><td>5 May 2027</td></tr></tbody></table>
+<tr><td>Sapporo Teine</td><td>Late Nov 2026</td><td>5 May 2027</td></tr></tbody></table></div>
 <p>Niseko's night skiing runs from 12 December 2026 to 22 March 2027. Rusutsu's night skiing runs 16:00 to 20:00 from mid December to 30 March 2027. Resorts often open with only a few runs, so check each resort's lift status before you go.</p>
 <h2 id="when">When the snow is best</h2>
 <p>Opening day is not the same as good skiing. In most seasons the base builds through December, and January and February have the most frequent fresh snow. March brings longer days and spring conditions.</p>
