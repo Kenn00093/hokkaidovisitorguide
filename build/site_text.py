@@ -10,22 +10,12 @@ HOME_DESC = ("A practical, up-to-date guide to Hokkaido: Niseko and the other sk
              "Otaru, Furano's lavender and getting around, with every price and date checked.")
 
 HOME_HTML = """
-<section class="hero">
-  <div class="wrap hero-inner">
-    <p class="kicker">Hokkaido travel and ski guide</p>
-    <h1>Hokkaido, planned properly</h1>
-    <p class="lead">Powder skiing at Niseko, Rusutsu and Furano, the Sapporo Snow Festival, Otaru's canal, drift ice and summer lavender. Every price, season date and booking rule is checked against official sources and dated, so you can plan with confidence.</p>
-    {figure}
-  </div>
-</section>
+{hero}
 <section class="wrap answer" aria-labelledby="quick-title">
   <h2 id="quick-title">Hokkaido in one paragraph</h2>
   <p>Hokkaido is Japan's northernmost main island, about a 90-minute flight from Tokyo. Most visitors fly into New Chitose Airport near Sapporo. In winter it has some of the world's most reliable powder snow, with Niseko, Rusutsu, Kiroro, Furano and Tomamu the best-known resorts, and Sapporo's Snow Festival in early February. In summer it is cool and green, with flower fields around Furano and Biei, national parks and road trips. Trains link the main cities, but a car opens up the countryside, and in winter you need to be confident on snow.</p>
 </section>
-<section class="wrap" style="margin-top:44px;padding-bottom:56px" aria-labelledby="guides-title">
-  <h2 id="guides-title">Latest guides</h2>
-  <ul class="cards">{cards}</ul>
-</section>
+{groups}
 """
 
 HUBS = {
@@ -70,7 +60,7 @@ PRIVACY = """
 <h2 id="logs">Server logs</h2>
 <p>Our hosting provider, Cloudflare, may keep standard technical logs (such as IP addresses) for security and performance.</p>
 <h2 id="photos">Photos</h2>
-<p>Photos on our guides are freely licensed images from Wikimedia Commons, credited under each photo. They load from Wikimedia's servers, which may log standard technical data such as your IP address under the <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" rel="noopener" target="_blank">Wikimedia privacy policy</a>.</p>
+<p>Photos on our guides are freely licensed images from Wikimedia Commons, credited under each photo and on our <a href="/photo-credits/">photo credits page</a>. They load from Wikimedia's servers, which may log standard technical data such as your IP address under the <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" rel="noopener" target="_blank">Wikimedia privacy policy</a>.</p>
 <h2 id="links">Links to other sites</h2>
 <p>Booking partners and other external sites have their own privacy policies.</p>
 """
